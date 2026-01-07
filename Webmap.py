@@ -35,7 +35,7 @@ def get_color_logic(val):
     return "Excelente", [44, 123, 182, 230]             # Azul Escuro
 
 # --- EXECUÇÃO DO FLUXO ---
-PATH = '/home/ras/onedrive_ro/h2r/linux/geocodig/web_map/dados/mapa_atualizado.gpkg'
+PATH = 'dados/mapa_atualizado.gpkg'
 gdf = load_and_fix_data(PATH)
 
 if not gdf.empty:
